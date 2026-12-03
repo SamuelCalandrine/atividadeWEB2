@@ -1,0 +1,9 @@
+COLOQUE A MÚSICA AQUI
+
+1. Salve o arquivo de áudio nesta pasta (musicas/).
+2. Dê a ele o nome:  musica.mp3
+3. Se preferir outro nome, abra experiencia.html e troque o src do <audio>:
+   <audio id="audio" preload="metadata" src="musicas/SEU-ARQUIVO.mp3"></audio>
+
+Formatos aceitos pelos navegadores: .mp3, .ogg, .wav, .m4a
+Dica: nomes de arquivo sem espaços e sem acentos evitam problemas.

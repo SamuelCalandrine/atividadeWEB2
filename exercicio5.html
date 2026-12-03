@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="pt-br">
+  <head>
+    <title>Exercício 5</title>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="atividades.css" />
+  </head>
+  <body>
+    <nav class="navegacao">
+      <ul class="menu">
+        <li><a href="index.html" class="menu-link">Início</a></li>
+        <li><a href="curriculo.html" class="menu-link">Currículo</a></li>
+        <li><a href="experiencia.html" class="menu-link">Experiência</a></li>
+        <li><a href="contato.html" class="menu-link">Contato</a></li>
+        <li><a href="atividades.html" class="menu-link">Atividades</a></li>
+      </ul>
+    </nav>
+    <main class="sobre pagina">
+      <h1 class="sobre-titulo">Login</h1>
+      <form id="formLogin" class="formulario-contato" novalidate>
+        <div class="grupo-form">
+          <label for="email">E-mail</label>
+          <input type="email" id="email" class="campo-form" placeholder="seuemail@exemplo.com" />
+          <small id="erro-email" class="msg-erro" aria-live="polite"></small>
+        </div>
+        <div class="grupo-form">
+          <label for="senha">Senha</label>
+          <input type="password" id="senha" class="campo-form" />
+          <small id="erro-senha" class="msg-erro" aria-live="polite"></small>
+        </div>
+        <button type="submit" class="botao-enviar">Entrar</button>
+        <p id="msgSucesso" class="msg-sucesso" aria-live="polite"></p>
+      </form>
+    </main>
+      <p class="link-voltar"><a href="atividades.html">Voltar para as atividades</a></p>
+    <script src="exercicio5.js"></script>
+  </body>
+</html>

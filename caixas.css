@@ -1,0 +1,67 @@
+.area-painel { overflow-x: auto; margin-top: 2rem; }
+
+#painel {
+  width: 100%;
+  max-width: 40.25rem;
+  margin: 0 auto;
+  overflow: hidden;
+}
+
+.caixa {
+  float: left;
+  margin: 0.3125rem;
+  border: 2px solid var(--primaria);
+  border-radius: 4px;
+  overflow: hidden;
+  background: rgba(255, 255, 255, 0.04);
+  max-width: 100%;
+}
+
+.caixa img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+}
+
+#caixa1 { width: 10.875rem; height: 15.0625rem; }
+#caixa2 { width: 9.375rem;  height: 9.375rem; }
+#caixa3 { width: 15rem;     height: 20.375rem; }
+#caixa4 { width: 8.125rem;  height: 2.9375rem; }
+#caixa5 { width: 8.25rem;   height: 4.5rem; }
+#caixa6 { width: 8.1875rem; height: 5.625rem; }
+#caixa7 { width: 18.75rem;  height: 10.5625rem; }
+#caixa8 { width: 16.875rem; height: 10.125rem; }
+#caixa9 { width: 18.75rem;  height: 10.5625rem; }
+
+@media (max-width: 900px) {
+  html { font-size: 14px; }
+}
+
+@media (max-width: 700px) {
+  html { font-size: 13px; }
+
+  .area-painel { margin-top: 1rem; }
+
+  #painel { border: none; }
+
+  .caixa { margin: 0.25rem; }
+}
+
+@media (max-width: 420px) {
+  html { font-size: 12px; }
+
+  .caixa {
+    float: none;
+    width: 100% !important;
+    height: auto !important;
+    aspect-ratio: 16 / 9;
+  }
+
+  #caixa1, #caixa3 { aspect-ratio: 3 / 4; }
+  #caixa2 { aspect-ratio: 1 / 1; }
+  #caixa4 { aspect-ratio: 604 / 216; }
+  #caixa5 { aspect-ratio: 800 / 438; }
+  #caixa6 { aspect-ratio: 1200 / 827; }
+}

@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="pt-br">
+  <head>
+    <title>Experiência — Douglas Paiva</title>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Douglas Paiva recebe o Prêmio Nobel da Paz 2022 e apresenta a canção Agradeça a Ele." />
+    <link rel="stylesheet" href="estilo.css" />
+  </head>
+  <body>
+    <nav class="menu">
+      <ul>
+        <li><a href="index.html">◄ Início</a></li>
+        <li><a href="curriculo.html">Currículo</a></li>
+        <li><a href="contato.html">Contato</a></li>
+        <li><a href="atividades.html">Atividades</a></li>
+      </ul>
+    </nav>
+
+    <header class="topo-exp revelar">
+      <p class="etiqueta">Estocolmo · 10 de dezembro de 2022</p>
+      <h1>Douglas Paiva<br /><span>Prêmio Nobel da Paz</span></h1>
+      <p class="topo-frase">“Então agradeça a ele!”</p>
+      <a class="rolar-baixo" href="#premio" aria-label="Ver o discurso">↓</a>
+    </header>
+
+    <main class="pagina-exp">
+      <section id="premio" class="premio revelar">
+        <figure class="premio-figura">
+          <img src="imagens/nobel.png" alt="Douglas Paiva recebendo o Prêmio Nobel da Paz" />
+          <figcaption>Cerimônia do Nobel da Paz, Estocolmo 2022</figcaption>
+        </figure>
+
+        <div class="premio-texto">
+          <h2 class="titulo-secao">O discurso</h2>
+          <p class="citacao">
+            Eu tenho apenas um pedido para a humanidade: quando encontrar alguém
+            especial, não tenha medo de demonstrar seus sentimentos. Dedique
+            minha música à sua garota, olhe nos olhos dela e deixe que a melodia
+            fale aquilo que suas palavras não conseguem expressar.
+          </p>
+          <p class="citacao">
+            Porque o mundo pode até acabar, mas uma boa declaração de amor
+            merece ser eterna.
+          </p>
+          <p class="assinatura">— Douglas Paiva, Nobel da Paz, 2022. 🏆❤️</p>
+        </div>
+      </section>
+
+      <section class="album-secao revelar">
+        <h2 class="titulo-secao">Agradeça a Ele — single</h2>
+        <p class="album-dica">Passe o mouse no disco para ver o play.</p>
+
+        <div class="album-pilha" id="pilha"></div>
+
+        <div class="player" id="player">
+          <img id="playerCapa" class="player-capa" src="albuns/capa1.png" alt="Capa do álbum Agradeça a Ele" />
+          <div class="player-info">
+            <strong id="playerTitulo">Nada tocando</strong>
+            <span id="playerArtista">Clique no play do álbum</span>
+          </div>
+          <div class="tempo-area">
+            <input type="range" id="progresso" class="barra barra-progresso" min="0" max="100" value="0" step="0.1" aria-label="Tempo da música" />
+            <div class="tempos">
+              <span id="tempoAtual">0:00</span>
+              <span id="tempoTotal">0:00</span>
+            </div>
+          </div>
+          <button id="playerPlay" class="botao-player" type="button" aria-label="Tocar ou pausar">▶</button>
+        </div>
+
+        <audio id="audio" preload="none" src="musicas/musica.mp3"></audio>
+      </section>
+
+      <section class="numeros revelar">
+        <h2 class="titulo-secao">Em números</h2>
+        <div class="numeros-grade">
+          <div class="numero"><strong class="contador" data-alvo="10">0</strong><span>milhões de fãs</span></div>
+          <div class="numero"><strong class="contador" data-alvo="3">0</strong><span>prêmios internacionais</span></div>
+          <div class="numero"><strong class="contador" data-alvo="2022">0</strong><span>ano do Nobel</span></div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="rodape-exp">
+      <p>“A música que une, a gratidão que move.”</p>
+      <ul class="rodape-links">
+        <li><a href="index.html">Início</a></li>
+        <li><a href="curriculo.html">Currículo</a></li>
+        <li><a href="contato.html">Contato</a></li>
+        <li><a href="atividades.html">Atividades</a></li>
+      </ul>
+      <p class="rodape-copia">© 2026 Douglas Paiva</p>
+    </footer>
+
+    <script src="album.js"></script>
+    <script src="experiencia.js"></script>
+  </body>
+</html>

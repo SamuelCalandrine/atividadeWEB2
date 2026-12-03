@@ -1,0 +1,41 @@
+<!doctype html>
+<html>
+  <head>
+    <body>
+      <title>Formulario</title>
+      <meta charset="UTF-8" />
+      <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+      <link rel="stylesheet" href="style.css" />
+      <form>
+        <div>
+          <label for="nomePessoa"> Nome:</label>
+          <input type="text" id="nomePessoa" name="nomePessoa" />
+        </div>
+        <label for="dataNascimento"> Data de Nascimento (Mês/Dia/Ano):</label>
+        <input type="date" id="dataNascimento" name="dataNascimento" />
+        <div>
+          <label for="senhaPessoa"> Senha:</label>
+          <input type="password" id="senhaPessoa" name="senhaPessoa" />
+        </div>
+        <div>
+          <label for="bio">Biografia:</label>
+          <textarea id="bio" name="bio"></textarea>
+        </div>
+        <fieldset>
+          <legend>Endereço:</legend>
+          <div>
+            <label for="numero">Número da Casa:</label>
+            <input type="text" id="numeroInput" name="numero" />
+          </div>
+          <div>
+            <label for="estado">Estado:</label>
+            <select id="estadoSelect" name="estado">
+              <option value="GO">GO</option>
+              <option value="MG" selected>MG</option>
+            </select>
+          </div>
+        </fieldset>
+      </form>
+    </body>
+  </head>
+</html>
